@@ -15,7 +15,7 @@ I build Python applications that connect **language models, useful tools, spatia
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/safdarwattu)
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/MuhammadSafdar786/)
 
-[![Live apps](https://img.shields.io/badge/live_apps-37-22c55e?style=flat-square&logo=streamlit&logoColor=white)](#live)
+[![Live apps](https://img.shields.io/badge/live_apps-39-22c55e?style=flat-square&logo=streamlit&logoColor=white)](#live)
 [![Profile visuals](https://img.shields.io/github/actions/workflow/status/safdar404/safdar404/profile-visuals.yml?label=live%20dashboard&style=flat-square&logo=githubactions&logoColor=white)](#live)
 [![Followers](https://img.shields.io/github/followers/safdar404?label=followers&style=flat-square&logo=github&color=7C3AED)](https://github.com/safdar404?tab=followers)
 [![Stars](https://img.shields.io/github/stars/safdar404?affiliations=OWNER&label=stars&style=flat-square&logo=github&color=eda100)](https://github.com/safdar404?tab=repositories)
@@ -41,7 +41,7 @@ I am a **GIS & GeoAI specialist with 14+ years of delivery** for government, inf
 <table>
 <tr>
 <td align="center" width="16%"><strong>14+</strong><br /><sub>years in GIS &amp; remote sensing</sub></td>
-<td align="center" width="16%"><strong>37</strong><br /><sub>deployed apps, auto-monitored</sub></td>
+<td align="center" width="16%"><strong>39</strong><br /><sub>deployed apps, auto-monitored</sub></td>
 <td align="center" width="16%"><strong>12</strong><br /><sub>generative &amp; agentic AI apps</sub></td>
 <td align="center" width="16%"><strong>8</strong><br /><sub>applied ML studies</sub></td>
 <td align="center" width="16%"><strong>9</strong><br /><sub>n8n automation workflows</sub></td>
@@ -91,18 +91,18 @@ I am a **GIS & GeoAI specialist with 14+ years of delivery** for government, inf
 <a id="live"></a>
 ## 📡 Live Portfolio Dashboard
 
-**37 deployed apps, checked automatically.** The visuals below are rebuilt every 6 hours by a [GitHub Action](./.github/workflows/profile-visuals.yml) that pings each deployment and reads this account's activity. Nothing here is typed by hand.
+**39 deployed apps, checked automatically.** The visuals below are rebuilt every 6 hours by a [GitHub Action](./.github/workflows/profile-visuals.yml) that pings each deployment and reads this account's activity. Nothing here is typed by hand.
 
 <p>
-<img src="./assets/generated/portfolio-infographic.svg" alt="Live portfolio at a glance: 37 deployments by domain, hosting platforms and agent capability coverage" width="100%" />
+<img src="./assets/generated/portfolio-infographic.svg" alt="Live portfolio at a glance: 39 deployments by domain, hosting platforms and agent capability coverage" width="100%" />
 </p>
 
 <p>
-<img src="./assets/generated/live-status.svg" alt="Live deployment status board for all 37 apps" width="100%" />
+<img src="./assets/generated/live-status.svg" alt="Live deployment status board for all 39 apps" width="100%" />
 </p>
 
 <details>
-<summary><strong>🚦 Quick launch · all 37 apps with real-time status badges</strong></summary>
+<summary><strong>🚦 Quick launch · all 39 apps with real-time status badges</strong></summary>
 <br />
 
 <table>
@@ -124,7 +124,7 @@ I am a **GIS & GeoAI specialist with 14+ years of delivery** for government, inf
 <tr><td><a href="https://safdar404.github.io/lexora-legal-rag/">🚀 Lexora Legal Research</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-lexora-legal-rag.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://langchain-rag-document-assistant.neat-grove-8624.chatgpt.site/">🚀 LangChain RAG Assistant</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Flangchain-rag-document-assistant-neat-grove-8624-chatgpt-site.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://his-ai-agentic-solutions.lovable.app/">🚀 HIS AI Agentic Solutions</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fhis-ai-agentic-solutions-lovable-app.json&style=flat-square" alt="live status" /></td><td></td></tr>
-<tr><td colspan="3"><strong>GeoAI & GIS</strong> · 12</td></tr>
+<tr><td colspan="3"><strong>GeoAI & GIS</strong> · 13</td></tr>
 <tr><td><a href="https://geosentinel-drain-floodops.neat-grove-8624.chatgpt.site/">🚀 GeoSentinel Drain FloodOps</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fgeosentinel-drain-floodops-neat-grove-8624-chatgpt-site.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://islamabad-feature-intelligence.safdarwatto7714.chatgpt.site">🚀 Islamabad Feature Intelligence</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fislamabad-feature-intelligence-safdarwatto7714-chatgpt-site.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://geoai-resilience-intelligence-suite.neat-grove-8624.chatgpt.site/">🚀 GeoAI Resilience Suite</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fgeoai-resilience-intelligence-suite-neat-grove-8624-chatgpt-site.json&style=flat-square" alt="live status" /></td><td></td></tr>
@@ -137,6 +137,7 @@ I am a **GIS & GeoAI specialist with 14+ years of delivery** for government, inf
 <tr><td><a href="https://safdar404.github.io/land-cover-data-preparation/">🚀 Land Cover Dataset QA</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-land-cover-data-preparation.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://lulc-molusce-swat-agent.streamlit.app/">🚀 LULC · MOLUSCE · SWAT+ Agent</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Flulc-molusce-swat-agent-streamlit-app.json&style=flat-square" alt="live status" /></td><td><a href="https://github.com/safdar404/lulc-molusce-swat-agent"><img src="https://img.shields.io/github/last-commit/safdar404/lulc-molusce-swat-agent?label=updated&style=flat-square&color=3987e5" alt="last commit" /></a></td></tr>
 <tr><td><a href="https://safdar404.github.io/rag-geoai-labs/">🚀 RAG & GeoAI Labs</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-rag-geoai-labs.json&style=flat-square" alt="live status" /></td><td></td></tr>
+<tr><td><a href="https://geoplratest.streamlit.app/">🚀 Test-GeoStack GIS App</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fgeoplratest-streamlit-app.json&style=flat-square" alt="live status" /></td><td><a href="https://github.com/safdar404/geoplratest"><img src="https://img.shields.io/github/last-commit/safdar404/geoplratest?label=updated&style=flat-square&color=3987e5" alt="last commit" /></a></td></tr>
 <tr><td colspan="3"><strong>Machine Learning</strong> · 3</td></tr>
 <tr><td><a href="https://safdar404.github.io/python-ai-lab/">🚀 Python & AI Analytics Lab</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-python-ai-lab.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://safdar404.github.io/prediction-studio/">🚀 Prediction Studio</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-prediction-studio.json&style=flat-square" alt="live status" /></td><td></td></tr>
@@ -145,10 +146,11 @@ I am a **GIS & GeoAI specialist with 14+ years of delivery** for government, inf
 <tr><td><a href="https://safdar404.github.io/laptop-intelligence/">🚀 Laptop Sales Intelligence</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-laptop-intelligence.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://safdar404.github.io/customer-purchase-intelligence/">🚀 Customer Purchase Intelligence</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-customer-purchase-intelligence.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://safdar404.github.io/superstore-bi/">🚀 Superstore Sales Intelligence</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar404-github-io-superstore-bi.json&style=flat-square" alt="live status" /></td><td></td></tr>
-<tr><td colspan="3"><strong>Engineering & OCR</strong> · 3</td></tr>
+<tr><td colspan="3"><strong>Engineering & OCR</strong> · 4</td></tr>
 <tr><td><a href="https://his-bill-scanner.neat-grove-8624.chatgpt.site/">🚀 Zarwa / HIS Bill Scanner</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fhis-bill-scanner-neat-grove-8624-chatgpt-site.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://ai-cad-bim-flow.lovable.app/">🚀 Planora AI CAD-BIM-GIS</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fai-cad-bim-flow-lovable-app.json&style=flat-square" alt="live status" /></td><td></td></tr>
 <tr><td><a href="https://mep-scanner-system.neat-grove-8624.chatgpt.site/">🚀 MEP Scanner System</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fmep-scanner-system-neat-grove-8624-chatgpt-site.json&style=flat-square" alt="live status" /></td><td></td></tr>
+<tr><td><a href="https://corporate-events-management-api.streamlit.app/">🚀 Corporate Events Management API</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fcorporate-events-management-api-streamlit-app.json&style=flat-square" alt="live status" /></td><td><a href="https://github.com/safdar404/corporate-events-management-api"><img src="https://img.shields.io/github/last-commit/safdar404/corporate-events-management-api?label=updated&style=flat-square&color=3987e5" alt="last commit" /></a></td></tr>
 <tr><td colspan="3"><strong>Learning & Growth</strong> · 1</td></tr>
 <tr><td><a href="https://safdar-mindful-growth.safdarwatto7714.chatgpt.site/">🚀 Steady Growth Companion</a></td><td><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsafdar404%2Fsafdar404%2Fmain%2Fassets%2Fgenerated%2Fbadges%2Fsafdar-mindful-growth-safdarwatto7714-chatgpt-site.json&style=flat-square" alt="live status" /></td><td></td></tr>
 </table>

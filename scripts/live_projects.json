@@ -260,6 +260,12 @@
       "url": "https://safdar404.github.io/rag-geoai-labs/"
     },
     {
+      "name": "Test-GeoStack GIS App",
+      "domain": "geoai",
+      "url": "https://geoplratest.streamlit.app/",
+      "repo": "geoplratest"
+    },
+    {
       "name": "Python & AI Analytics Lab",
       "domain": "ml",
       "url": "https://safdar404.github.io/python-ai-lab/"
@@ -303,6 +309,12 @@
       "name": "MEP Scanner System",
       "domain": "eng",
       "url": "https://mep-scanner-system.neat-grove-8624.chatgpt.site/"
+    },
+    {
+      "name": "Corporate Events Management API",
+      "domain": "eng",
+      "url": "https://corporate-events-management-api.streamlit.app/",
+      "repo": "corporate-events-management-api"
     },
     {
       "name": "Steady Growth Companion",
